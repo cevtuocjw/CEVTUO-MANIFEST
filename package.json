@@ -1,0 +1,7 @@
+{
+  "name": "cevtuo-manifest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CEVTUO MANIFEST — 本地优先的具身出海工作台（纯 ES 模块核心 + Web 原型 + MCP）"
+}

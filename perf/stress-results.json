@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-22T02:11:20.579Z",
+  "clauses": 200,
+  "events": 300,
+  "buildMs": 480.5,
+  "replayMs": 371.2,
+  "deriveMs": 3,
+  "roundTripMs": 555,
+  "shipDays": 18,
+  "obligations": 14,
+  "ledgerRows": 429,
+  "numericKeys": 21,
+  "auditReady": true,
+  "hashMatch": true,
+  "replayOk": true,
+  "ok": true
+}

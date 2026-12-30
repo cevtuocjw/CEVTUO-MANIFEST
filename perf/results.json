@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-22T01:50:54.777Z",
+  "viewport": "1440x900",
+  "thresholds": {
+    "fps": 50,
+    "rerenderMs": 300
+  },
+  "replay": {
+    "frames": 122,
+    "fps": 60,
+    "avgFrameMs": 16.67,
+    "p95FrameMs": 16.7
+  },
+  "rerenderMs": {
+    "battery": 13.6,
+    "proveOpen": 1,
+    "clearWhatIf": 5.9,
+    "redTeamStorm": 4.9
+  },
+  "errors": [],
+  "pass": true
+}
